@@ -159,6 +159,7 @@ BASE_SCRIPTS = [
     'p2p_emercoin_format.py',
     'p2p_emercoin07.py',
     'feature_names.py',
+    'feature_fv.py',
     'feature_pos_minting.py',
     'feature_v10_activation.py',
     'feature_auxpow.py',
